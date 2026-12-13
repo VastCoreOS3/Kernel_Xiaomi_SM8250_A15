@@ -1,4 +1,4 @@
-# kernel_xiaomi_sm8250_mod
+# Kernel_Xiaomi_SM8250_A15
 
 只服务 **alioth**、只编 **MIUI / HyperOS**、源码**纯净**的内核仓库，基于 [LineageOS 22.1 小米 sm8250 内核源码](https://github.com/LineageOS/android_kernel_xiaomi_sm8250)。
 
@@ -55,7 +55,7 @@
 git clone https://github.com/VastCoreOS3/kernel-build-scripts.git
 cd kernel-build-scripts
 git clone -b android15-lineage22-mod --depth 1 \
-  https://github.com/VastCoreOS3/kernel_xiaomi_sm8250_mod.git kernel
+  https://github.com/VastCoreOS3/Kernel_Xiaomi_SM8250_A15.git kernel
 export KERNEL_DIR="$PWD/kernel"
 
 bash scripts/setup-env.sh      # 装依赖 + swap（桌面机可 SWAP_SIZE=0）
